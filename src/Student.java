@@ -90,3 +90,4 @@ public boolean isHonors() {
     return "Student{" + "name= " + name +'\'' + ", id '" + id + '\'' +", major = '" + major +'\'' +", gpa = '" + gpa + '\'' + ", credits = " + credits + '}';
 }
 }
+
